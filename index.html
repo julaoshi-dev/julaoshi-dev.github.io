@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>矩老师 · 跨境支付对接顾问</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.7;
+    }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .hero {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 80px 24px 60px;
+      border-bottom: 1px solid #21262d;
+    }
+    .hero .tag {
+      display: inline-block;
+      background: #1f6feb22;
+      border: 1px solid #1f6feb55;
+      color: #58a6ff;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -0.5px;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #8b949e;
+      max-width: 580px;
+    }
+
+    section {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px;
+      border-bottom: 1px solid #21262d;
+    }
+    section h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 28px;
+      color: #f0f6fc;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .service-card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .service-card .icon { font-size: 1.5rem; margin-bottom: 10px; }
+    .service-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 6px; }
+    .service-card p { font-size: 0.88rem; color: #8b949e; }
+
+    .clients {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .client-tag {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 0.9rem;
+      color: #c9d1d9;
+    }
+
+    .why-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .why-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 0.97rem;
+    }
+    .why-list li .dot {
+      margin-top: 6px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #58a6ff;
+      flex-shrink: 0;
+    }
+
+    .collab-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .step {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .step .num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #1f6feb33;
+      border: 1px solid #1f6feb88;
+      color: #58a6ff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .step .text h4 { font-size: 0.97rem; font-weight: 600; margin-bottom: 2px; }
+    .step .text p { font-size: 0.88rem; color: #8b949e; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+    }
+    .contact-item {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .contact-item .label { font-size: 0.8rem; color: #8b949e; margin-bottom: 4px; }
+    .contact-item .value { font-size: 0.97rem; font-weight: 500; }
+
+    .footer {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #484f58;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="tag">跨境支付 · 承兑 · 通道对接</div>
+    <h1>矩老师<br>支付对接顾问</h1>
+    <p>从币圈走来，在支付行业落脚。专注跨境收款、承兑业务、通道对接与风控落地。踩过坑，所以更看重长期、稳定、可持续。</p>
+  </div>
+
+  <section>
+    <h2>服务内容</h2>
+    <div class="services">
+      <div class="service-card">
+        <div class="icon">🔗</div>
+        <h3>支付通道对接</h3>
+        <p>支付宝、微信支付、境外收款通道技术接入，含沙盒测试、签名验签、回调处理。</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🌍</div>
+        <h3>跨境收款方案</h3>
+        <p>针对跨境电商、外贸团队，提供境外客户收款、人民币结算、多通道备份方案。</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">💱</div>
+        <h3>承兑业务支持</h3>
+        <p>法币出入金通道对接，稳定币结算链路，合规 KYC 结构设计，规避监管风险。</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🛡️</div>
+        <h3>风控与对账</h3>
+        <p>回调幂等设计、自动对账脚本、异常订单排查、结算周期优化。</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🔍</div>
+        <h3>通道选型咨询</h3>
+        <p>根据你的业务场景，评估通道资质、费率、稳定性，给出具体建议。</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🚨</div>
+        <h3>故障排查</h3>
+        <p>通道挂了、回调收不到、结算对不上？快速定位并给出解决方案。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>服务客户群体</h2>
+    <div class="clients">
+      <span class="client-tag">🛒 跨境电商卖家</span>
+      <span class="client-tag">🏭 外贸企业</span>
+      <span class="client-tag">💰 承兑商</span>
+      <span class="client-tag">🪙 Web3 / 币圈项目</span>
+      <span class="client-tag">📱 独立开发者</span>
+      <span class="client-tag">🏪 境外收款商户</span>
+      <span class="client-tag">💸 出入金平台</span>
+      <span class="client-tag">🌐 海外华人商家</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>为什么找我</h2>
+    <ul class="why-list">
+      <li><div class="dot"></div><div>从币圈出入金做起，深度理解合规与风险边界</div></li>
+      <li><div class="dot"></div><div>主流通道均有实战对接经验（支付宝、微信、Stripe、境外银行卡）</div></li>
+      <li><div class="dot"></div><div>踩过跑路通道、封号、二清风险，知道怎么提前规避</div></li>
+      <li><div class="dot"></div><div>不卖课、不卖系统，只做具体问题的具体解决</div></li>
+      <li><div class="dot"></div><div>只接长期、稳定、可持续的业务</div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>合作方式</h2>
+    <div class="collab-steps">
+      <div class="step"><div class="num">1</div><div class="text"><h4>说清楚你的业务场景</h4><p>你在做什么，遇到了什么问题，用 Telegram 或邮件简单描述</p></div></div>
+      <div class="step"><div class="num">2</div><div class="text"><h4>我来评估可行性</h4><p>通常 24 小时内给出初步判断，是否能做、大概怎么做</p></div></div>
+      <div class="step"><div class="num">3</div><div class="text"><h4>确认方案与报价</h4><p>按需求复杂度，提供具体方案和费用说明</p></div></div>
+      <div class="step"><div class="num">4</div><div class="text"><h4>开始执行</h4><p>交付可用的对接方案、代码或咨询报告</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>联系我</h2>
+    <div class="contact-grid">
+      <div class="contact-item"><div class="label">Telegram</div><div class="value"><a href="https://t.me/julaoshi">@julaoshi</a></div></div>
+      <div class="contact-item"><div class="label">邮箱</div><div class="value"><a href="mailto:zz273431572@gmail.com">zz273431572@gmail.com</a></div></div>
+      <div class="contact-item"><div class="label">QQ</div><div class="value">273431572</div></div>
+      <div class="contact-item"><div class="label">频道</div><div class="value"><a href="https://t.me/xiazaizhifu">矩老师支付笔记</a></div></div>
+      <div class="contact-item"><div class="label">GitHub</div><div class="value"><a href="https://github.com/julaoshi-dev">julaoshi-dev</a></div></div>
+      <div class="contact-item"><div class="label">Twitter</div><div class="value"><a href="https://twitter.com/s273431">@s273431</a></div></div>
+    </div>
+  </section>
+
+  <div class="footer">
+    © 2026 矩老师 · 只做长期、稳定的事
+  </div>
+
+</body>
+</html>
